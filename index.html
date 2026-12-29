@@ -35,6 +35,6 @@ const clean=(v,d)=>(v||d).replace(/[^\w-]/g,'').slice(0,40);
 const play='https://play.google.com/store/apps/details?id=com.hamsick.studytown&referrer='+encodeURIComponent('utm_source='+clean(q.get('utm_source'),'web')+'&utm_campaign='+clean(q.get('utm_campaign'),'page'));
 function set(k){const s=S[k];document.documentElement.lang=k==='zh'?'zh-Hant':k;$('l').value=k;$('t1').textContent=s[0];$('t2').textContent=s[1];
  for(const i of['b1','b2']){const a=$(i);a.textContent=ios?s[4]:s[2];a.classList.remove('off');a.href=ios?IOS_URL:play}
- $('n1').textContent=s[3];if(!/Android/.test(navigator.userAgent)&&!ios){const l=document.createElement('a');l.href=IOS_URL;l.textContent=s[4];l.style.cssText='color:inherit;font-weight:700;display:inline-block;margin-left:6px';$('n1').append(' ',l)}['f1','g1','f2','g2','f3','g3'].forEach((i,n)=>$(i).textContent=s[6+n]);$('u1').textContent=s[12];$('u2').textContent=s[13]}
+ $('n1').textContent=s[3];if(!/Android/.test(navigator.userAgent)&&!ios)for(const i of['b1','b2']){let l=$(i+'i');if(!l){l=document.createElement('a');l.id=i+'i';l.className='b';l.style.marginTop='10px';$(i).after(l)}l.href=IOS_URL;l.textContent=s[4]}['f1','g1','f2','g2','f3','g3'].forEach((i,n)=>$(i).textContent=s[6+n]);$('u1').textContent=s[12];$('u2').textContent=s[13]}
 const n=(q.get('lang')||navigator.language||'en').toLowerCase().slice(0,2);set(S[n]?n:'en');$('l').onchange=e=>set(e.target.value);
 </script></body></html>
