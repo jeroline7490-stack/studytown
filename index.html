@@ -24,17 +24,17 @@ footer{margin-top:30px;font-size:13px;color:#6b4f38}footer a{color:inherit}
 <footer>함식랩 (Hamsik Lab) · <a href="mailto:jeroline7490@gmail.com">jeroline7490@gmail.com</a><br><a href="terms.html" id="u1"></a> · <a href="privacy.html" id="u2"></a></footer>
 </main><script>
 const S={
-ko:['혼자 공부하지 말고 같이 앉아서 공부해요','전 세계 사람들이 앉아 있는 3D 도서관에서 오늘 공부를 시작해보세요.','Google Play에서 무료로 받기','안드로이드에서 쓸 수 있어요. 아이폰 버전도 곧 나와요.','아이폰 버전은 곧 나와요','지금은 안드로이드에서만 받을 수 있어요.','앉으면 바로 기록','빈자리에 앉는 순간부터 공부시간이 쌓여요.','방해되는 앱은 잠깐 멈춤','공부하는 동안 고른 앱만 쓰고 나머지는 막아줘요.','친구랑 같은 방에서','친구가 공부를 시작하면 알림이 오고, 바로 같은 방에 들어가요.','이용약관','개인정보처리방침'],
-en:['Don’t study alone. Take a seat with us.','Start today’s session in a 3D library with people from around the world.','Get it free on Google Play','Available on Android. iPhone version coming soon.','iPhone version coming soon','Available on Android for now.','Sit down, timer starts','Your study time counts from the moment you take a seat.','Distracting apps, paused','Pick the apps you need. The rest stay blocked while you study.','Same room as your friends','Get a ping when a friend starts, then join their room.','Terms','Privacy'],
-ja:['ひとりじゃなく、みんなで勉強しよう','世界中の人が集まる3D図書館で、今日の勉強を始めましょう。','Google Playで無料ダウンロード','Androidで利用できます。iPhone版も近日公開。','iPhone版は近日公開','現在はAndroidのみ対応しています。','座ればすぐ記録','席に座った瞬間から勉強時間がたまります。','気が散るアプリは一時停止','必要なアプリだけ選んで、ほかは勉強中ブロックします。','友だちと同じ部屋で','友だちが勉強を始めると通知が届き、すぐ同じ部屋に入れます。','利用規約','プライバシーポリシー'],
-zh:['別再一個人讀書，一起坐下來吧','在坐滿世界各地同伴的3D圖書館，開始今天的學習。','在 Google Play 免費下載','支援 Android，iPhone 版即將推出。','iPhone 版即將推出','目前僅支援 Android。','坐下就開始計時','從坐下的那一刻起，讀書時間就會累積。','讓分心的 App 暫停','選好需要的 App，其他的在讀書時會被封鎖。','和朋友在同一間房','朋友開始讀書時會收到通知，馬上就能加入。','使用條款','隱私權政策']};
+ko:['혼자 공부하지 말고 같이 앉아서 공부해요','전 세계 사람들이 앉아 있는 3D 도서관에서 오늘 공부를 시작해보세요.','Google Play에서 무료로 받기','안드로이드와 아이폰에서 모두 쓸 수 있어요.','App Store에서 무료로 받기','지금은 안드로이드에서만 받을 수 있어요.','앉으면 바로 기록','빈자리에 앉는 순간부터 공부시간이 쌓여요.','방해되는 앱은 잠깐 멈춤','공부하는 동안 고른 앱만 쓰고 나머지는 막아줘요.','친구랑 같은 방에서','친구가 공부를 시작하면 알림이 오고, 바로 같은 방에 들어가요.','이용약관','개인정보처리방침'],
+en:['Don’t study alone. Take a seat with us.','Start today’s session in a 3D library with people from around the world.','Get it free on Google Play','Available on Android and iPhone.','Get it free on the App Store','Available on Android for now.','Sit down, timer starts','Your study time counts from the moment you take a seat.','Distracting apps, paused','Pick the apps you need. The rest stay blocked while you study.','Same room as your friends','Get a ping when a friend starts, then join their room.','Terms','Privacy'],
+ja:['ひとりじゃなく、みんなで勉強しよう','世界中の人が集まる3D図書館で、今日の勉強を始めましょう。','Google Playで無料ダウンロード','AndroidとiPhoneで利用できます。','App Storeで無料ダウンロード','現在はAndroidのみ対応しています。','座ればすぐ記録','席に座った瞬間から勉強時間がたまります。','気が散るアプリは一時停止','必要なアプリだけ選んで、ほかは勉強中ブロックします。','友だちと同じ部屋で','友だちが勉強を始めると通知が届き、すぐ同じ部屋に入れます。','利用規約','プライバシーポリシー'],
+zh:['別再一個人讀書，一起坐下來吧','在坐滿世界各地同伴的3D圖書館，開始今天的學習。','在 Google Play 免費下載','支援 Android 與 iPhone。','在 App Store 免費下載','目前僅支援 Android。','坐下就開始計時','從坐下的那一刻起，讀書時間就會累積。','讓分心的 App 暫停','選好需要的 App，其他的在讀書時會被封鎖。','和朋友在同一間房','朋友開始讀書時會收到通知，馬上就能加入。','使用條款','隱私權政策']};
 const q=new URLSearchParams(location.search),$=i=>document.getElementById(i);
-const IOS_URL='';// 아이폰 출시되면 앱스토어 주소를 여기에
+const IOS_URL='https://apps.apple.com/app/study-town-study-with-me/id6850029817';
 const ios=/iPhone|iPad|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
 const clean=(v,d)=>(v||d).replace(/[^\w-]/g,'').slice(0,40);
 const play='https://play.google.com/store/apps/details?id=com.hamsick.studytown&referrer='+encodeURIComponent('utm_source='+clean(q.get('utm_source'),'web')+'&utm_campaign='+clean(q.get('utm_campaign'),'page'));
 function set(k){const s=S[k];document.documentElement.lang=k==='zh'?'zh-Hant':k;$('l').value=k;$('t1').textContent=s[0];$('t2').textContent=s[1];
- const wait=ios&&!IOS_URL;for(const i of['b1','b2']){const a=$(i);a.textContent=wait?s[4]:ios?'App Store':s[2];a.classList.toggle('off',wait);if(wait)a.removeAttribute('href');else a.href=ios?IOS_URL:play}
- $('n1').textContent=wait?s[5]:s[3];['f1','g1','f2','g2','f3','g3'].forEach((i,n)=>$(i).textContent=s[6+n]);$('u1').textContent=s[12];$('u2').textContent=s[13]}
+ for(const i of['b1','b2']){const a=$(i);a.textContent=ios?s[4]:s[2];a.classList.remove('off');a.href=ios?IOS_URL:play}
+ $('n1').textContent=s[3];if(!/Android/.test(navigator.userAgent)&&!ios){const l=document.createElement('a');l.href=IOS_URL;l.textContent=s[4];l.style.cssText='color:inherit;font-weight:700;display:inline-block;margin-left:6px';$('n1').append(' ',l)}['f1','g1','f2','g2','f3','g3'].forEach((i,n)=>$(i).textContent=s[6+n]);$('u1').textContent=s[12];$('u2').textContent=s[13]}
 const n=(q.get('lang')||navigator.language||'en').toLowerCase().slice(0,2);set(S[n]?n:'en');$('l').onchange=e=>set(e.target.value);
 </script></body></html>
