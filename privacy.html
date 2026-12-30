@@ -19,7 +19,7 @@
 </head>
 <body>
 <h1>Study Town 개인정보처리방침</h1>
-<p class="muted">시행일: 2026년 12월 22일 (이전 시행일: 2026년 11월 24일) · 운영: 함식랩 (hamsick)</p>
+<p class="muted">시행일: 2026년 12월 30일 (이전 시행일: 2026년 12월 22일) · 운영: 함식랩 (hamsick)</p>
 <div class="lang"><a href="#ko">한국어</a><a href="#en">English</a><a href="#delete">계정 삭제 / Delete account</a><a href="terms.html">이용약관 / Terms</a></div>
 
 <section id="ko">
@@ -35,6 +35,7 @@
 <tr><td>친구 목록, 친구 요청</td><td>친구 기능</td><td>서버</td></tr>
 <tr><td>편지 내용 (최근 50개)</td><td>이용자 간 편지 주고받기</td><td>서버</td></tr>
 <tr><td>채팅 내용</td><td>같은 방 이용자에게 실시간 표시 (서버에 따로 저장하지 않음)</td><td>저장 안 함</td></tr>
+<tr><td>번역할 채팅·편지 글 <b>(선택)</b><br><span class="muted">번역을 켠 이용자의 화면에 보이는, 다른 언어로 쓰인 글. 글을 쓴 사람이 번역을 켜지 않았어도 읽는 사람이 번역을 켜면 포함됩니다.</span></td><td>다른 언어로 온 채팅·편지를 이용자가 고른 언어로 번역. 처음에는 꺼져 있으며, 앱에서 동의한 뒤에만 번역합니다.</td><td>글 내용은 서버에 저장하지 않음 (편지 번역 결과는 기기에만, 하루에 번역한 글자 수는 서버에 보관)</td></tr>
 <tr><td>알림 토큰(푸시 주소), 알림 설정</td><td>친구 공부 시작 알림 보내기</td><td>서버</td></tr>
 <tr><td>신고 내용 (신고 이유, 신고 대상의 최근 채팅·편지 일부)</td><td>부적절한 이용 확인 및 조치</td><td>서버</td></tr>
 <tr><td>차단 목록</td><td>차단한 사람의 편지·채팅 막기</td><td>서버, 기기</td></tr>
@@ -72,8 +73,10 @@
 <tr><td>Unity Technologies (미국 등)</td><td>로그인, 데이터 저장, 친구·실시간 방 기능 (Unity Gaming Services)</td><td>1번 표의 서버 보관 항목</td></tr>
 <tr><td>Google LLC (미국 등)</td><td>푸시 알림 (Firebase Cloud Messaging), 광고 (AdMob), 구글 로그인·Google Play 결제 (Android)</td><td>알림 토큰, 광고 식별자(Android), 구글 계정 식별자, 결제 기록</td></tr>
 <tr><td>Apple Inc. (미국 등)</td><td>Apple로 로그인, App Store 결제, 푸시·잠금화면 알림 (iPhone)</td><td>Apple 계정 식별자, 결제 기록</td></tr>
+<tr><td>Microsoft Corporation (미국 등)</td><td>채팅·편지 번역 (Azure Translator). 번역에 동의한 이용자만</td><td>번역할 채팅·편지의 글 내용 (닉네임·계정 정보는 보내지 않음)</td></tr>
 </table>
 <p class="muted">이전 시기·방법: 앱 이용 시 네트워크를 통해 수시로 전송 / 보관 기간: 3번과 같음. 국외 이전을 원하지 않으면 계정을 삭제할 수 있으나, 이 경우 온라인 기능을 쓸 수 없습니다.</p>
+<p>채팅·편지 번역은 선택 기능이며, 쓰지 않아도 앱의 다른 기능은 그대로 쓸 수 있습니다. 앱의 내 정보 → 설정에서 번역을 끄면 동의가 취소되어 그때부터 글을 보내지 않고, 기기에 저장된 번역도 지웁니다.</p>
 
 <h2>5. 광고</h2>
 <p>앱은 Google AdMob 광고를 보여줍니다.</p>
@@ -110,7 +113,7 @@
 
 <section id="en">
 <h1>Study Town Privacy Policy</h1>
-<p class="muted">Effective: December 22, 2026 · Operated by 함식랩 (Hamsik Lab, developer: hamsick)</p>
+<p class="muted">Effective: December 30, 2026 (previous version December 22, 2026) · Operated by 함식랩 (Hamsik Lab, developer: hamsick)</p>
 <p>Study Town is available on Android and iPhone (iOS). Where the platforms differ, it is noted below.</p>
 
 <h2>1. Information we collect</h2>
@@ -121,6 +124,7 @@
 <li><b>Purchase records</b> (store transaction ID, product, time): verifying purchases, delivering items, preventing duplicate delivery, refund support. Payments are processed by Google Play or the App Store; we never receive card details.</li>
 <li><b>Friends, friend requests, letters</b> (latest 50): social features.</li>
 <li><b>Chat</b>: shown live to people in the same room; not stored on our servers.</li>
+<li><b>Chat and letter text for translation</b> (optional): if you turn translation on, text written in other languages that appears on your screen is sent for translation into the language you chose. This may include messages from people who have not turned translation on themselves. It is off by default and works only after you agree in the app. The text is not stored on our servers; translated letters are kept only on your device, and we store only the number of characters translated per day.</li>
 <li><b>Push token and notification settings</b>: friend study alerts.</li>
 <li><b>Reports</b> (reason, recent chat/letter excerpts of the reported user) and <b>block list</b>: safety and moderation.</li>
 <li><b>Error and diagnostic logs</b> (error message, app version, device model, OS version, feature status such as permission results): finding and fixing bugs; deleted after up to 90 days.</li>
@@ -134,7 +138,7 @@
 <p>We keep your data until you delete your account, then delete it immediately. Reports are kept up to 1 year, purchase records up to 5 years as required by Korean consumer protection law, and diagnostic logs up to 90 days.</p>
 
 <h2>4. Service providers and international transfer</h2>
-<p>We use Unity Technologies (Unity Gaming Services: sign-in, storage, friends, rooms), Google LLC (Firebase Cloud Messaging, AdMob, Google Sign-In, Google Play Billing) and Apple Inc. (Sign in with Apple, App Store purchases, notifications). Data may be stored outside your country, including the United States. We do not sell your personal information.</p>
+<p>We use Unity Technologies (Unity Gaming Services: sign-in, storage, friends, rooms), Google LLC (Firebase Cloud Messaging, AdMob, Google Sign-In, Google Play Billing) and Apple Inc. (Sign in with Apple, App Store purchases, notifications). If you agree to use translation, the text of chats and letters to be translated (without nicknames or account information) is sent to Microsoft Corporation (Azure Translator). You can turn this off anytime in My Info → Settings, which withdraws your consent and deletes translations saved on your device. Data may be stored outside your country, including the United States. We do not sell your personal information.</p>
 
 <h2>5. Ads</h2>
 <p>On Android, Google may use your advertising ID to show personalized ads; you can reset or delete it in your phone's Google settings. On iPhone, the app does not track you across other companies' apps or websites. See <a href="https://policies.google.com/technologies/ads">Google's ad policy</a>.</p>
